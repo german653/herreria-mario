@@ -57,7 +57,7 @@ const Gallery = () => {
                         </span>
                     </h2>
                     <p className="text-gray-400 text-lg max-w-2xl mx-auto">
-                        Algunos de nuestros proyectos realizados. Cada trabajo refleja nuestro compromiso con la excelencia.
+                        Algunos de mis proyectos realizados. Cada trabajo refleja mi compromiso con la excelencia.
                     </p>
                 </motion.div>
 

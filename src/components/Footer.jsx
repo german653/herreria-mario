@@ -11,15 +11,6 @@ const Footer = () => {
         { name: 'Testimonios', href: '#testimonials' },
     ];
 
-    const services = [
-        'Rejas y Protecciones',
-        'Portones',
-        'Estructuras Metálicas',
-        'Herrería Decorativa',
-        'Reparaciones',
-        'Trabajos a Medida',
-    ];
-
     const contactInfo = [
         {
             icon: (
@@ -27,8 +18,8 @@ const Footer = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                 </svg>
             ),
-            text: '+54 9 11 1234-5678',
-            href: 'tel:+5491112345678'
+            text: '+54 9 11 3541624118',
+            href: 'tel:+549113541624118'
         },
         {
             icon: (
@@ -37,7 +28,7 @@ const Footer = () => {
                 </svg>
             ),
             text: 'WhatsApp',
-            href: 'https://wa.me/5491112345678'
+            href: 'https://wa.me/549113541624118'
         },
         {
             icon: (
@@ -45,8 +36,8 @@ const Footer = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                 </svg>
             ),
-            text: 'mario.oviedo@herreria.com',
-            href: 'mailto:mario.oviedo@herreria.com'
+            text: 'shyaragas_carlospaz@hotmail.com',
+            href: 'mailto:shyaragas_carlospaz@hotmail.com'
         },
         {
             icon: (
@@ -55,7 +46,7 @@ const Footer = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                 </svg>
             ),
-            text: 'Buenos Aires, Argentina',
+            text: 'Villa Carlos Paz, Argentina',
             href: null
         },
     ];
@@ -71,7 +62,7 @@ const Footer = () => {
     return (
         <footer id="contact" className="bg-dark-950 border-t border-dark-800">
             <div className="container-custom section-padding">
-                <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-12 mb-12">
                     {/* About Column */}
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
@@ -90,12 +81,12 @@ const Footer = () => {
                             </span>
                         </div>
                         <p className="text-gray-400 leading-relaxed mb-4">
-                            Herrería profesional a domicilio. Transformamos el metal en soluciones seguras y estéticas para tu hogar o negocio.
+                            Herrería profesional a domicilio. Transformo el metal en soluciones seguras y estéticas para tu hogar o negocio.
                         </p>
                         <div className="flex space-x-4">
                             {/* Social Media Icons */}
                             <a
-                                href="https://facebook.com"
+                                href="https://www.facebook.com/friends/requests/?profile_id=100002176675518"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="w-10 h-10 bg-dark-800 border border-dark-700 rounded-lg flex items-center justify-center text-gray-400 hover:text-primary-500 hover:border-primary-500 transition-all duration-300"
@@ -105,7 +96,7 @@ const Footer = () => {
                                 </svg>
                             </a>
                             <a
-                                href="https://instagram.com"
+                                href="https://www.instagram.com/mariooviedo2370/"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="w-10 h-10 bg-dark-800 border border-dark-700 rounded-lg flex items-center justify-center text-gray-400 hover:text-primary-500 hover:border-primary-500 transition-all duration-300"
@@ -137,25 +128,6 @@ const Footer = () => {
                                     >
                                         {link.name}
                                     </a>
-                                </li>
-                            ))}
-                        </ul>
-                    </motion.div>
-
-                    {/* Services Column */}
-                    <motion.div
-                        initial={{ opacity: 0, y: 20 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        transition={{ duration: 0.6, delay: 0.2 }}
-                    >
-                        <h3 className="font-display text-lg font-bold text-white mb-4">
-                            Servicios
-                        </h3>
-                        <ul className="space-y-2">
-                            {services.map((service, index) => (
-                                <li key={index} className="text-gray-400 text-sm">
-                                    {service}
                                 </li>
                             ))}
                         </ul>

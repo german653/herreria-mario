@@ -41,7 +41,7 @@ const WhyChooseUs = () => {
                 </svg>
             ),
             title: 'Experiencia Comprobada',
-            description: 'Más de 15 años en el rubro y +200 clientes satisfechos respaldan nuestro trabajo.'
+            description: 'Más de 5 años en el rubro y +200 clientes satisfechos respaldan mi trabajo.'
         },
         {
             icon: (
@@ -50,7 +50,7 @@ const WhyChooseUs = () => {
                 </svg>
             ),
             title: 'Servicio a Domicilio',
-            description: 'Vamos hasta tu hogar o negocio. Evaluación y asesoramiento in situ sin cargo.'
+            description: 'Voy hasta tu hogar o negocio. Evaluación y asesoramiento sin cargo.'
         },
         {
             icon: (
@@ -59,7 +59,7 @@ const WhyChooseUs = () => {
                 </svg>
             ),
             title: 'Garantía de Trabajos',
-            description: 'Todos nuestros trabajos incluyen garantía. Tu satisfacción es nuestra prioridad.'
+            description: 'Todos mis trabajos incluyen garantía. Tu satisfacción es mi prioridad.'
         },
     ];
 
@@ -96,11 +96,11 @@ const WhyChooseUs = () => {
                     <h2 className="font-display text-4xl md:text-5xl font-bold text-white mb-4">
                         ¿Por Qué{' '}
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-400 to-primary-600">
-                            Elegirnos?
+                            Elegirme?
                         </span>
                     </h2>
                     <p className="text-gray-400 text-lg max-w-2xl mx-auto">
-                        Compromiso, calidad y profesionalismo en cada proyecto que realizamos.
+                        Compromiso, calidad y profesionalismo en cada proyecto que realizo.
                     </p>
                 </motion.div>
 

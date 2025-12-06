@@ -40,7 +40,7 @@ const CTA = () => {
 
                     {/* Description */}
                     <p className="text-xl text-gray-300 mb-8 leading-relaxed max-w-2xl mx-auto">
-                        Obtén un presupuesto gratuito y sin compromiso. Te asesoramos y ayudamos a hacer realidad tu proyecto de herrería.
+                        Obtén un presupuesto gratuito y sin compromiso. Te asesoro y ayudaré a hacer realidad tu proyecto de herrería.
                     </p>
 
                     {/* Benefits */}

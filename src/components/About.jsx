@@ -40,14 +40,14 @@ const About = () => {
                         <h2 className="font-display text-4xl md:text-5xl font-bold text-white mb-6">
                             Sobre{' '}
                             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-400 to-primary-600">
-                                Nosotros
+                                Mi
                             </span>
                         </h2>
                         <p className="text-gray-300 text-lg leading-relaxed mb-6">
-                            Soy <strong className="text-primary-500">Mario Roberto Oviedo</strong>, herrero profesional con más de 15 años de experiencia transformando el metal en obras de arte funcionales y duraderas.
+                            Soy <strong className="text-primary-500">Mario Roberto Oviedo</strong>, herrero profesional con más de 5 años de experiencia transformando el metal en obras de arte funcionales y duraderas.
                         </p>
                         <p className="text-gray-300 text-lg leading-relaxed mb-6">
-                            Mi pasión por el trabajo artesanal y el compromiso con la excelencia me han permitido crear soluciones personalizadas para cientos de clientes en toda la zona de Buenos Aires.
+                            Mi pasión por el trabajo artesanal y el compromiso con la excelencia me han permitido crear soluciones personalizadas para cientos de clientes en toda la zona.
                         </p>
                         <p className="text-gray-300 text-lg leading-relaxed mb-8">
                             Cada proyecto es único y lo abordo con dedicación, precisión y atención al detalle, garantizando resultados que superan las expectativas.
@@ -56,7 +56,7 @@ const About = () => {
                         {/* Stats */}
                         <div className="grid grid-cols-3 gap-6">
                             {[
-                                { number: '15+', label: 'Años' },
+                                { number: '5+', label: 'Años' },
                                 { number: '200+', label: 'Proyectos' },
                                 { number: '100%', label: 'Satisfacción' },
                             ].map((stat, index) => (

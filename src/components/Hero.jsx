@@ -39,7 +39,7 @@ const Hero = () => {
                         transition={{ duration: 0.5, delay: 0.1 }}
                         className="text-lg md:text-xl text-gray-400 mb-10 leading-relaxed max-w-3xl mx-auto"
                     >
-                        Servicio profesional de herrería a domicilio con más de 15 años de experiencia en Buenos Aires. Calidad garantizada en cada proyecto.
+                        Servicio profesional de herrería a domicilio con años de experiencia en Villa Carlos Paz. Calidad garantizada en cada proyecto.
                     </motion.p>
 
                     {/* Features */}
@@ -50,7 +50,7 @@ const Hero = () => {
                         className="flex flex-wrap justify-center gap-4 mb-10"
                     >
                         {[
-                            { text: '15+ Años de Experiencia' },
+                            { text: '5+ Años de Experiencia' },
                             { text: 'Servicio a Domicilio' },
                             { text: 'Respuesta Inmediata' },
                         ].map((feature, index) => (

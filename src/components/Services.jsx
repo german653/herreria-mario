@@ -101,7 +101,7 @@ const Services = () => {
                     className="text-center mb-12"
                 >
                     <h2 className="font-display text-3xl md:text-4xl font-bold text-white mb-4">
-                        Nuestros <span className="text-primary-600">Servicios</span>
+                        Mis <span className="text-primary-600">Servicios</span>
                     </h2>
                     <p className="text-gray-400 text-base max-w-2xl mx-auto">
                         Soluciones completas en herrería para tu hogar o negocio. Calidad garantizada en cada proyecto.
