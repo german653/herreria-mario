@@ -7,17 +7,10 @@ const Gallery = () => {
     const isInView = useInView(ref, { once: true, margin: "-100px" });
     const [selectedImage, setSelectedImage] = useState(null);
 
-    // Placeholder gallery items - En una implementación real, estas serían imágenes reales
     const galleryItems = [
-        { id: 1, title: 'Reja de Seguridad', category: 'Rejas' },
-        { id: 2, title: 'Portón Corredizo', category: 'Portones' },
-        { id: 3, title: 'Estructura Metálica', category: 'Estructuras' },
-        { id: 4, title: 'Baranda Decorativa', category: 'Decoración' },
-        { id: 5, title: 'Protección para Ventana', category: 'Rejas' },
-        { id: 6, title: 'Pérgola de Metal', category: 'Estructuras' },
-        { id: 7, title: 'Escalera de Hierro', category: 'Decoración' },
-        { id: 8, title: 'Portón Batiente', category: 'Portones' },
-        { id: 9, title: 'Reja Artística', category: 'Rejas' },
+        { id: 1, title: 'Portón Elevadizo (Video)', category: 'Portones', type: 'video', src: '/video-porton.mp4' },
+        { id: 2, title: 'Portón Elevadizo', category: 'Portones', type: 'image', src: '/porton-elevadizo.jpeg' },
+        { id: 3, title: 'Portón Corredizo', category: 'Portones', type: 'image', src: '/poton-corredizo.jpeg' },
     ];
 
     const containerVariants = {
@@ -77,18 +70,43 @@ const Gallery = () => {
                             className="group relative aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-dark-800 to-dark-900 border border-dark-700 cursor-pointer"
                             onClick={() => setSelectedImage(item)}
                         >
-                            {/* Placeholder Image Background */}
-                            <div className="absolute inset-0 bg-gradient-to-br from-primary-500/20 to-primary-700/20 flex items-center justify-center">
-                                <svg className="w-16 h-16 text-primary-500/50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                                </svg>
-                            </div>
+                            {/* Content: Video, Image, or Placeholder */}
+                            {item.type === 'video' && item.src ? (
+                                <>
+                                    <video
+                                        src={item.src}
+                                        className="absolute inset-0 w-full h-full object-cover z-0"
+                                        muted
+                                        playsInline
+                                    />
+                                    {/* Play button overlay for video */}
+                                    <div className="absolute inset-0 flex items-center justify-center z-10">
+                                        <div className="w-20 h-20 bg-primary-500/90 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                            <svg className="w-10 h-10 text-white ml-1" fill="currentColor" viewBox="0 0 24 24">
+                                                <path d="M8 5v14l11-7z" />
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </>
+                            ) : item.type === 'image' && item.src ? (
+                                <img
+                                    src={item.src}
+                                    alt={item.title}
+                                    className="absolute inset-0 w-full h-full object-cover z-0"
+                                />
+                            ) : (
+                                <div className="absolute inset-0 bg-gradient-to-br from-primary-500/20 to-primary-700/20 flex items-center justify-center z-0">
+                                    <svg className="w-16 h-16 text-primary-500/50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                    </svg>
+                                </div>
+                            )}
 
                             {/* Overlay */}
-                            <div className="absolute inset-0 bg-gradient-to-t from-dark-950 via-dark-950/50 to-transparent opacity-60 group-hover:opacity-80 transition-opacity duration-300"></div>
+                            <div className="absolute inset-0 bg-gradient-to-t from-dark-950 via-dark-950/50 to-transparent opacity-30 group-hover:opacity-50 transition-opacity duration-300 z-15"></div>
 
                             {/* Content */}
-                            <div className="absolute bottom-0 left-0 right-0 p-6 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                            <div className="absolute bottom-0 left-0 right-0 p-6 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300 z-20">
                                 <div className="inline-block px-3 py-1 bg-primary-500/20 border border-primary-500/50 rounded-full text-primary-400 text-xs font-semibold mb-2">
                                     {item.category}
                                 </div>
@@ -98,7 +116,7 @@ const Gallery = () => {
                             </div>
 
                             {/* Hover Icon */}
-                            <div className="absolute top-4 right-4 w-10 h-10 bg-primary-500 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transform scale-0 group-hover:scale-100 transition-all duration-300">
+                            <div className="absolute top-4 right-4 w-10 h-10 bg-primary-500 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transform scale-0 group-hover:scale-100 transition-all duration-300 z-20">
                                 <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7" />
                                 </svg>
@@ -119,7 +137,7 @@ const Gallery = () => {
                         ¿Quieres ver más trabajos o necesitas un proyecto personalizado?
                     </p>
                     <a
-                        href="https://wa.me/5493541624118"
+                        href="https://wa.me/5493541624118?text=Hola!%20Vengo%20de%20tu%20p%C3%A1gina%20web.%20Me%20encantaron%20los%20trabajos%20en%20la%20galer%C3%ADa%20y%20quisiera%20hacer%20una%20consulta."
                         target="_blank"
                         rel="noopener noreferrer"
                         className="btn-primary inline-flex items-center space-x-2"
@@ -146,11 +164,32 @@ const Gallery = () => {
                             {selectedImage.title}
                         </h3>
                         <p className="text-primary-500 mb-6">{selectedImage.category}</p>
-                        <div className="aspect-video bg-gradient-to-br from-primary-500/20 to-primary-700/20 rounded-xl flex items-center justify-center">
-                            <svg className="w-24 h-24 text-primary-500/50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                            </svg>
-                        </div>
+                        {/* Show video, image, or placeholder */}
+                        {selectedImage.type === 'video' && selectedImage.src ? (
+                            <div className="aspect-video bg-black rounded-xl overflow-hidden">
+                                <video
+                                    src={selectedImage.src}
+                                    className="w-full h-full object-contain"
+                                    controls
+                                    autoPlay
+                                    loop
+                                />
+                            </div>
+                        ) : selectedImage.type === 'image' && selectedImage.src ? (
+                            <div className="aspect-video bg-black rounded-xl overflow-hidden flex items-center justify-center">
+                                <img
+                                    src={selectedImage.src}
+                                    alt={selectedImage.title}
+                                    className="w-full h-full object-contain"
+                                />
+                            </div>
+                        ) : (
+                            <div className="aspect-video bg-gradient-to-br from-primary-500/20 to-primary-700/20 rounded-xl flex items-center justify-center">
+                                <svg className="w-24 h-24 text-primary-500/50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                </svg>
+                            </div>
+                        )}
                         <button
                             onClick={() => setSelectedImage(null)}
                             className="mt-6 btn-secondary"

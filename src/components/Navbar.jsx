@@ -73,7 +73,7 @@ const Navbar = () => {
                                 </motion.a>
                             ))}
                             <motion.a
-                                href="https://wa.me/5493541624118"
+                                href="https://wa.me/5493541624118?text=Hola!%20Vengo%20de%20tu%20p%C3%A1gina%20web%20y%20me%20gustar%C3%ADa%20consultar%20sobre%20tus%20servicios%20de%20herrer%C3%ADa."
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 initial={{ opacity: 0, scale: 0.8 }}
@@ -103,73 +103,70 @@ const Navbar = () => {
                 </div>
             </motion.nav>
 
-            {/* Professional Mobile Menu Overlay */}
+            {/* Fullscreen Mobile Menu */}
             <AnimatePresence>
                 {isMobileMenuOpen && (
-                    <>
-                        {/* Backdrop */}
-                        <motion.div
-                            initial={{ opacity: 0 }}
-                            animate={{ opacity: 1 }}
-                            exit={{ opacity: 0 }}
-                            transition={{ duration: 0.2 }}
-                            className="fixed inset-0 bg-black/60 backdrop-blur-sm z-40 md:hidden"
+                    <motion.div
+                        initial={{ opacity: 0 }}
+                        animate={{ opacity: 1 }}
+                        exit={{ opacity: 0 }}
+                        transition={{ duration: 0.3 }}
+                        className="fixed inset-0 bg-dark-900/98 backdrop-blur-lg z-50 md:hidden"
+                    >
+                        {/* Close Button - Top Right */}
+                        <motion.button
+                            initial={{ opacity: 0, scale: 0.8 }}
+                            animate={{ opacity: 1, scale: 1 }}
+                            transition={{ delay: 0.1 }}
                             onClick={() => setIsMobileMenuOpen(false)}
-                        />
-
-                        {/* Slide-in Menu */}
-                        <motion.div
-                            initial={{ x: '100%' }}
-                            animate={{ x: 0 }}
-                            exit={{ x: '100%' }}
-                            transition={{ type: 'tween', duration: 0.3 }}
-                            className="fixed top-0 right-0 bottom-0 w-64 bg-dark-900 shadow-2xl z-50 md:hidden"
+                            className="absolute top-6 right-6 text-gray-400 hover:text-white p-3 rounded-full hover:bg-dark-800 transition-all"
+                            aria-label="Close menu"
                         >
-                            {/* Menu Header */}
-                            <div className="flex items-center justify-between p-4 border-b border-dark-700">
-                                <span className="font-display text-lg font-bold text-white">Menú</span>
-                                <button
-                                    onClick={() => setIsMobileMenuOpen(false)}
-                                    className="text-gray-400 hover:text-white p-2 rounded-md hover:bg-dark-800 transition-colors"
-                                    aria-label="Close menu"
-                                >
-                                    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
-                                    </svg>
-                                </button>
-                            </div>
+                            <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                            </svg>
+                        </motion.button>
 
-                            {/* Menu Links */}
-                            <nav className="p-4 space-y-1">
+                        {/* Centered Navigation Links */}
+                        <div className="flex flex-col items-center justify-center h-full px-6">
+                            <nav className="space-y-8">
                                 {navLinks.map((link, index) => (
                                     <motion.a
                                         key={link.name}
                                         href={link.href}
                                         onClick={(e) => scrollToSection(e, link.href)}
-                                        initial={{ opacity: 0, x: 20 }}
-                                        animate={{ opacity: 1, x: 0 }}
-                                        transition={{ delay: 0.05 * index }}
-                                        className="block px-4 py-3 text-gray-300 hover:text-white hover:bg-dark-800 rounded-md transition-all duration-200 font-medium"
+                                        initial={{ opacity: 0, y: 20 }}
+                                        animate={{ opacity: 1, y: 0 }}
+                                        transition={{ delay: 0.1 + 0.1 * index }}
+                                        className="block text-center text-3xl md:text-4xl font-bold text-white hover:text-primary-500 transition-colors duration-300"
                                     >
                                         {link.name}
                                     </motion.a>
                                 ))}
                             </nav>
 
-                            {/* Menu Footer CTA */}
-                            <div className="absolute bottom-0 left-0 right-0 p-4 border-t border-dark-700 bg-dark-950">
+                            {/* CTA Button */}
+                            <motion.div
+                                initial={{ opacity: 0, y: 20 }}
+                                animate={{ opacity: 1, y: 0 }}
+                                transition={{ delay: 0.6 }}
+                                className="mt-12"
+                            >
                                 <a
-                                    href="https://wa.me/5493541624118"
+                                    href="https://wa.me/5493541624118?text=Hola!%20Vengo%20de%20tu%20p%C3%A1gina%20web%20y%20me%20gustar%C3%ADa%20consultar%20sobre%20tus%20servicios%20de%20herrer%C3%ADa."
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="btn-primary w-full text-center block"
+                                    className="btn-primary text-lg px-8 py-4"
                                     onClick={() => setIsMobileMenuOpen(false)}
                                 >
                                     Contactar Ahora
                                 </a>
-                            </div>
-                        </motion.div>
-                    </>
+                            </motion.div>
+                        </div>
+
+                        {/* Decorative gradient overlay */}
+                        <div className="absolute inset-0 bg-gradient-to-br from-primary-500/5 to-transparent pointer-events-none" />
+                    </motion.div>
                 )}
             </AnimatePresence>
         </>

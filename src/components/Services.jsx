@@ -14,7 +14,7 @@ const Services = () => {
                 </svg>
             ),
             title: 'Rejas y Protecciones',
-            description: 'Diseño e instalación de rejas de seguridad para ventanas, puertas y balcones. Garantizamos tu tranquilidad.',
+            description: 'Diseño e instalación de rejas de seguridad para ventanas, puertas y balcones. Garantizo tu tranquilidad.',
             features: ['Diseños personalizados', 'Acero de alta calidad', 'Instalación profesional']
         },
         {
@@ -161,7 +161,7 @@ const Services = () => {
                     className="text-center mt-10"
                 >
                     <a
-                        href="https://wa.me/5493541624118"
+                        href="https://wa.me/5493541624118?text=Hola!%20Vengo%20de%20tu%20p%C3%A1gina%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20tus%20servicios%20de%20herrer%C3%ADa."
                         target="_blank"
                         rel="noopener noreferrer"
                         className="btn-primary inline-flex items-center space-x-2"

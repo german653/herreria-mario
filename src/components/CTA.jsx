@@ -72,7 +72,7 @@ const CTA = () => {
                         className="flex flex-col sm:flex-row gap-4 justify-center items-center"
                     >
                         <a
-                            href="https://wa.me/5493541624118"
+                            href="https://wa.me/5493541624118?text=Hola!%20Vengo%20de%20tu%20p%C3%A1gina%20web%20y%20quiero%20solicitar%20un%20presupuesto%20sin%20compromiso."
                             target="_blank"
                             rel="noopener noreferrer"
                             className="btn-primary flex items-center space-x-2 text-lg px-10 py-4"

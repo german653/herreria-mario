@@ -28,7 +28,7 @@ const Footer = () => {
                 </svg>
             ),
             text: 'WhatsApp',
-            href: 'https://wa.me/549113541624118'
+            href: 'https://wa.me/5493541624118?text=Hola!%20Vengo%20de%20tu%20p%C3%A1gina%20web%20y%20me%20gustar%C3%ADa%20contactarte.'
         },
         {
             icon: (

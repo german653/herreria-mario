@@ -71,7 +71,7 @@ const Hero = () => {
                         className="flex flex-col sm:flex-row gap-3 justify-center items-center"
                     >
                         <a
-                            href="https://wa.me/5493541624118"
+                            href="https://wa.me/5493541624118?text=Hola!%20Vengo%20de%20tu%20p%C3%A1gina%20web%20y%20estoy%20interesado%20en%20contratar%20tus%20servicios%20de%20herrer%C3%ADa."
                             target="_blank"
                             rel="noopener noreferrer"
                             className="btn-primary flex items-center space-x-2"

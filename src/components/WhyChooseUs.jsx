@@ -14,7 +14,7 @@ const WhyChooseUs = () => {
                 </svg>
             ),
             title: 'Calidad Garantizada',
-            description: 'Utilizamos materiales de primera calidad y técnicas profesionales en cada proyecto.'
+            description: 'Utilizo materiales de primera calidad y técnicas profesionales en cada proyecto.'
         },
         {
             icon: (
